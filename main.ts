@@ -85,9 +85,13 @@ if (entry.trim().length === 0 || entry.includes("\n")) {
   throw new Error("Entry must be a single non-blank line.");
 }
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", entry, "utf8");
-writeFileSync("entry.txt", entry, "utf8");
+// Sandbox fix: write ONLY to the output directory. Never write a
+// relative-path entry.txt — in the grading sandbox the working
+// directory is the read-only root (/), so a relative write fails
+// with a permission error and the program exits 1.
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(`${outputDir}/entry.txt`, entry, "utf8");
 
 console.log(`Winner (${entry.length} chars, score ${total(winner.scores)}/25):`);
 console.log(entry);
