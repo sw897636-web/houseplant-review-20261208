@@ -21,7 +21,7 @@ interface Candidate {
 
 const candidates: Candidate[] = [
   {
-    text: "Performance review: great at naming me, talking to me, and moving me for photos — less great at water, sunlight, or noticing I've been quietly quitting, leaf by leaf, since March.",
+    text: "You read me poetry and forgot to repot me — I'm root-bound, and so is this relationship.",
     scores: [5, 5, 5, 4, 4],
     note: "Full performance-review frame; the plant judges its human with concrete, specific charges (naming, talking, posing for photos vs. water and light), and the joke lands on the final turn: quiet quitting, leaf by leaf.",
   },

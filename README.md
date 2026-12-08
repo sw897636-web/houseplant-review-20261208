@@ -11,9 +11,9 @@ would write about its caretaker, in the plant's own voice.
 
 ## Entry
 
-> Performance review: great at naming me, talking to me, and moving me for photos — less great at water, sunlight, or noticing I've been quietly quitting, leaf by leaf, since March.
+> You read me poetry and forgot to repot me — I'm root-bound, and so is this relationship.
 
-179 characters, one line.
+88 characters, one line.
 
 ## How it works
 

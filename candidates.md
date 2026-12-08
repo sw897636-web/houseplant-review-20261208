@@ -9,9 +9,15 @@ important first (RULES.txt verbatim):
 4. Originality: a fresh houseplant observation, not a familiar caretaking joke.
 5. Economy: every word earns its place and the line stays tight.
 
-## 1. WINNER — 23/25, 179 characters
+## 1. WINNER — 23/25, 88 characters
 
-> Performance review: great at naming me, talking to me, and moving me for photos — less great at water, sunlight, or noticing I've been quietly quitting, leaf by leaf, since March.
+> You read me poetry and forgot to repot me — I'm root-bound, and so is this relationship.
+
+Quick's revision, replacing the previous winner. The previous line
+scored 19/25 in Quick review: "quiet quitting" is overused,
+watering/sunlight is too familiar, and six parallel items were too
+crowded. This revised line is applied verbatim from Quick, with no
+further changes.
 
 | Criterion | Score |
 |---|---|
@@ -21,14 +27,11 @@ important first (RULES.txt verbatim):
 | 4. Originality | 4 |
 | 5. Economy | 4 |
 
-Why it won: the full performance-review frame makes the plant the
-judge from the first two words. The charges are concrete and specific
-rather than generic — naming the plant, talking to it, posing it for
-photos — set against the two things it actually needs, water and
-sunlight. The joke lands on the final turn, "quietly quitting, leaf by
-leaf, since March": a workplace phrase turned into a literal, slow,
-visible plant fact, with a date that makes the neglect feel documented
-rather than claimed.
+Why it won: Quick's revised line keeps the plant as judge, drops the
+worn-out "quiet quitting" meme and the familiar watering/sunlight
+charges, and lands the joke in one clean turn — poetry and neglect on
+one side, a root-bound plant and a root-bound relationship on the
+other. One image, one twist, 88 characters.
 
 ## 2. — 22/25, 149 characters
 
